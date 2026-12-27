@@ -1,0 +1,35 @@
+:root { color-scheme: light; font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; color: #152b2a; background: #f0f6f4; }
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.72; overflow-wrap: anywhere; }
+header { background: #fff; border-bottom: 1px solid #c8dad4; }
+nav, main { width: min(880px, calc(100% - 36px)); margin-inline: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 5px 18px; padding-block: 13px; }
+nav a { padding: 4px 6px; }
+nav a[aria-current] { color: #152b2a; font-weight: 800; }
+main { margin-block: 28px 52px; }
+.hero, article, .panel, figure { padding: clamp(16px, 4vw, 38px); border: 1px solid #c8dad4; border-radius: 16px; background: #fff; }
+.hero { background: #123c37; color: #fff; border: 0; }
+.hero a { color: #d3fff2; }
+h1, h2, h3 { line-height: 1.35; margin: 0 0 .65em; word-break: keep-all; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.45rem); }
+h2 { font-size: clamp(1.23rem, 3vw, 1.55rem); }
+article h2, .section { margin-top: 1.65em; }
+h3 { font-size: 1.08rem; }
+p { margin: .7em 0; }
+a { color: #075e59; text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid #b46b16; outline-offset: 4px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; margin-top: 16px; }
+.grid .panel { padding: 17px; }
+figure { margin: 12px 0; padding: 14px; }
+img { display: block; width: 100%; height: auto; border-radius: 6px; }
+figcaption { margin-top: 12px; }
+li + li { margin-top: .4em; }
+dt { font-weight: 750; margin-top: .6em; }
+dd { margin-inline-start: 0; }
+code, pre { font-family: Consolas, monospace; }
+pre { background: #edf5f1; border-radius: 8px; padding: 12px; white-space: pre-wrap; }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 1px solid #c8dad4; padding: .55em; vertical-align: top; text-align: left; }
+th { background: #e6f1ed; }
+.tools { margin-bottom: 18px; }
+@media (max-width: 520px) { nav, main { width: calc(100% - 24px); } th, td { padding: .35em; } ul, ol { padding-inline-start: 1.4em; } }

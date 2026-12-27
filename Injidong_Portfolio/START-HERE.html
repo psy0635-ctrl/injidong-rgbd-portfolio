@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인지동 포트폴리오 | 처음 보기</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav aria-label="자료 바로가기"><a href="START-HERE.html" aria-current="page">처음 보기</a><a href="portfolio.html">포트폴리오 본문</a><a href="START-HERE.html#demo">시연 이미지</a><a href="resume.html">이력서용 문구</a></nav></header>
+<main>
+<section class="hero">
+  <h1>인지동 포트폴리오</h1>
+  <p>촬영한 거리 데이터를 다른 PC로 옮겨도 같은 파일인지 확인하고, 원하는 영역을 다시 열어보는 Python PC 도구입니다.</p>
+  <p>팀 프로젝트 · 2026.09.28~11.22 · 개인 보관용</p>
+</section>
+<div class="grid">
+  <section class="panel"><h2><a href="portfolio.html">포트폴리오 본문</a></h2><p>촬영 ZIP을 받고 검증하는 과정과 PC에서 점군을 검토하는 방법을 읽습니다.</p></section>
+  <section class="panel"><h2><a href="#demo">시연 이미지 2장</a></h2><p>파일이 같은지 확인하는 화면과 선택 영역을 표시한 점군을 봅니다.</p></section>
+  <section class="panel"><h2><a href="resume.html">이력서용 문구</a></h2><p>기본형과 축약형 중 필요한 분량을 골라 복사할 수 있습니다.</p></section>
+</div>
+<section class="section" aria-labelledby="role">
+  <h2 id="role">맡은 역할과 시연 흐름</h2>
+  <p>팀에서 학교 서버 배포, 촬영 파일 전달과 인계를 맡았습니다. Python PC 도구에는 세션 목록 조회, 다운로드 ZIP의 크기·해시 확인, 점군 표시와 관심 영역 저장·재열기를 구현했습니다.</p>
+  <ol>
+    <li>집 Windows PC에서 테스트용 촬영 ZIP을 서버에 올리고 목록에서 찾았습니다.</li>
+    <li>별도 HTTP 클라이언트로 내려받은 5,800 B 파일의 크기와 SHA-256을 업로드 원본과 대조했습니다.</li>
+    <li>받은 ZIP을 뷰어에서 열어 점군 744점을 표시하고, 관심 영역 195점을 저장한 뒤 다시 열었습니다.</li>
+  </ol>
+  <p>HTTP 시험 12/12와 아래 이미지는 집 PC에서 만든 합성 데이터의 검증 결과입니다. 시연에서 사용한 서버와 뷰어의 자체 다운로드 기능은 서로 다른 응답 형식을 사용합니다. 실기기 전체 연동과 중량 예측 정확도는 이 시연의 검증 범위 밖입니다.</p>
+</section>
+<section class="section" aria-labelledby="terms">
+  <h2 id="terms">처음 읽는 용어</h2>
+  <dl>
+    <dt>RGB-D와 Depth</dt><dd>RGB-D는 색상과 거리 정보를 함께 담습니다. Depth는 카메라에서 물체까지의 거리 정보입니다.</dd>
+    <dt>점군과 ROI</dt><dd>점군은 거리 정보를 3차원 점으로 바꾼 결과입니다. ROI는 그중 따로 검토하고자 고른 관심 영역입니다.</dd>
+    <dt>SHA-256</dt><dd>파일 내용으로 계산한 해시값입니다. 여기서는 다운로드 파일이 업로드 원본과 같은지 확인하는 데 사용합니다.</dd>
+  </dl>
+</section>
+<section class="section" aria-labelledby="demo">
+  <h2 id="demo">시연 이미지</h2>
+  <figure><a href="docs/portfolio/api-response-and-sha256.png"><img src="docs/portfolio/api-response-and-sha256.png" alt="HTTP 응답 201·200·200과 합성 ZIP의 원본·다운로드 해시 대조"></a>
+  <figcaption><strong>1. 전송 확인</strong> · 업로드, 목록, 다운로드에 해당하는 201 → 200 → 200 응답과 원본·다운로드 파일의 해시를 비교해 보세요. 이미지를 누르면 원본 크기로 열립니다.</figcaption></figure>
+  <figure><a href="docs/portfolio/point-cloud-roi.png"><img src="docs/portfolio/point-cloud-roi.png" alt="왼쪽 후보 평면에 표시된 자홍색 ROI와 오른쪽 3차원 Depth 점군"></a>
+  <figcaption><strong>2. 받은 파일 검토</strong> · 왼쪽의 자홍색은 저장한 관심 영역입니다. 오른쪽은 카메라 좌표계의 3차원 점군입니다. 이미지를 누르면 원본 크기로 열립니다.</figcaption></figure>
+</section>
+</main></body></html>
